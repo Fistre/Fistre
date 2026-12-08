@@ -4,6 +4,10 @@
 
 🌐 **Personal Homepage:** [https://fistre.github.io/](https://fistre.github.io/)
 
+📄 **Selected Research & Open Source:**
+- **Source Motion Forcing for Trajectory-Consistent Causal Video Generation** (*Sole First Author*) — [arXiv:2612.10325](https://arxiv.org/abs/2612.10325) · [PDF](https://arxiv.org/pdf/2612.10325) · [Project Page](https://fistre.github.io/source-motion-forcing/)
+- **Dreamer 4-Style Visual World Model, Offline RL & Long-Horizon Rollout Distillation** — [dreamer4-pusht](https://github.com/Fistre/dreamer4-pusht) · [pusht-world-model](https://github.com/Fistre/pusht-world-model)
+
 🔭 **My research interests include:**
 - Causal Video Generation & Physical Trajectory Consistency
 - Visual World Models & Offline Imagination RL
